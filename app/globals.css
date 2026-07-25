@@ -49,22 +49,27 @@ html {
   scroll-padding-top: 84px
 }
 
-body {
-  margin: 0;
-  color: var(--ink);
-  background: var(--page);
-  font-family: var(--font-body), Arial, sans-serif;
-  font-size: 16px;
-  line-height: 1.68;
-  overflow-x: clip;
-}
-
 html,
 body {
   width: 100%;
-  max-width: none;
+  max-width: 100%;
   margin: 0;
   padding: 0;
+  overflow-x: hidden;
+}
+
+body {
+  position: relative;
+}
+
+main,
+section {
+  max-width: 100%;
+}
+
+img,
+svg {
+  max-width: 100%;
 }
 
 a {
@@ -193,6 +198,9 @@ h3 {
   padding: clamp(72px, 9vw, 118px) 0 90px;
   overflow: visible;
   background: #fff;
+
+  overflow-x: clip;
+  overflow-y: visible;
 }
 
 .hero-glow {
@@ -475,6 +483,15 @@ h3 {
   backdrop-filter: blur(8px);
 }
 
+.case-content-grid>*,
+.case-customer-feature>*,
+.migration-work-section>*,
+.assessment-ui-story>*,
+.assessment-build-story>*,
+.assessment-logic-story>* {
+  min-width: 0;
+}
+
 @media (hover: none) {
   .cursor-glow {
     display: none;
@@ -489,6 +506,24 @@ h3 {
   .about-visual,
   .about-visual--wide {
     min-height: 300px;
+  }
+}
+
+@media (max-width: 700px) {
+  .nav-inner {
+    width: calc(100% - 32px);
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .brand {
+    min-width: 0;
+  }
+
+  .container {
+    width: calc(100% - 32px);
   }
 }
 
@@ -6833,7 +6868,9 @@ footer {
     gap: 22px;
   }
 }
+
 @media (prefers-reduced-motion: reduce) {
+
   *,
   *::before,
   *::after {
@@ -6882,7 +6919,7 @@ footer {
   font-weight: 700;
 }
 
-.not-found-inner > p {
+.not-found-inner>p {
   max-width: 590px;
 
   margin: 30px 0 0;

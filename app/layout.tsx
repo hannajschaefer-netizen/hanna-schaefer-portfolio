@@ -26,7 +26,7 @@ const plexMono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://your-domain.com"),
+  metadataBase: new URL("https://www.hannajschaefer.com"),
   title: {
     default: "Hanna Schaefer | Technical Product & Project Manager",
     template: "%s | Hanna Schaefer",
