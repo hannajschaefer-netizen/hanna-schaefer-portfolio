@@ -74,8 +74,9 @@ export default function Home() {
 
       <main id="top">
         <section className="hero">
+          <div className="hero-glow-layer" aria-hidden="true">
           <div className="hero-glow hero-glow--green" />
-          <div className="hero-glow hero-glow--gold" />
+          <div className="hero-glow hero-glow--gold" /></div>
           <div className="container hero-grid">
             <div>
               <p className="eyebrow">Technical Product &amp; Project Manager</p>

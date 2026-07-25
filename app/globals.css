@@ -203,6 +203,21 @@ h3 {
   overflow-y: visible;
 }
 
+.hero .container {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-glow-layer {
+  position: absolute;
+  inset: 0;
+
+  overflow: hidden;
+
+  pointer-events: none;
+  z-index: 0;
+}
+
 .hero-glow {
   position: absolute;
   border-radius: 50%;
@@ -524,6 +539,20 @@ h3 {
 
   .container {
     width: calc(100% - 32px);
+  }
+  
+  .hero-glow--green {
+    width: 420px;
+    height: 420px;
+
+    right: -180px;
+  }
+
+  .hero-glow--gold {
+    width: 440px;
+    height: 440px;
+
+    left: -220px;
   }
 }
 
