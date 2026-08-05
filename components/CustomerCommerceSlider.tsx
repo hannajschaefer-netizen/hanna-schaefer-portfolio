@@ -14,25 +14,25 @@ const slides = [
     markers: [
       {
         number: "01",
-        top: "18%",
-        left: "9%",
+        top: "21%",
+        left: "4%",
         title: "Company context",
         description:
-          "The storefront experience was shaped by the signed-in customer's company relationship rather than a generic anonymous session.",
+          "The navigation experience was shaped by the signed-in customer's company relationship rather than a generic anonymous information.",
       },
       {
         number: "02",
-        top: "28%",
+        top: "33%",
         left: "37%",
         title: "Assortment visibility",
         description:
-          "Customer assortment and webstore eligibility helped determine which products were actually available to purchase.",
+          "Customer assortment and webstore eligibility helped determine which products were actually available to purchase for their team.",
 
       },
       {
         number: "03",
-        top: "87%",
-        left: "77%",
+        top: "77%",
+        left: "76%",
         title: "Contract Pricing",
         description:
           "Displayed pricing could reflect customer-specific commercial agreements instead of a universal storefront price.",
@@ -43,7 +43,7 @@ const slides = [
 
   {
     image:
-      "/images/case-studies/b2b-commerce/search-filter-page.png",
+      "/images/case-studies/b2b-commerce/search-assortment.png",
 
     alt:
       "Custom B2B product search and filtering interface",
@@ -51,24 +51,24 @@ const slides = [
     markers: [
       {
         number: "01",
-        top: "16%",
-        left: "38%",
+        top: "12%",
+        left: "70%",
         title: "Purpose-built search",
         description:
           "Search gave customers a faster route into a large technical catalog without requiring them to navigate category structures manually.",
       },
       {
         number: "02",
-        top: "45%",
-        left: "13%",
+        top: "29%",
+        left: "15%",
         title: "Attribute filtering",
         description:
           "Facets helped buyers narrow products based on the attributes that actually mattered to their purchasing decision.",
       },
       {
         number: "03",
-        top: "66%",
-        left: "72%",
+        top: "30%",
+        left: "42%",
         title: "Relevant results",
         description:
           "Search results still respected the product and customer rules already controlling the storefront experience.",
@@ -78,7 +78,7 @@ const slides = [
 
   {
     image:
-      "/images/case-studies/b2b-commerce/login-page.png",
+      "/images/case-studies/b2b-commerce/customer-page.png",
 
     alt:
       "Customized B2B ecommerce login experience",
@@ -86,19 +86,19 @@ const slides = [
     markers: [
       {
         number: "01",
-        top: "25%",
-        left: "26%",
+        top: "34%",
+        left: "39%",
         title: "Branded entry point",
         description:
           "The login experience could provide a more recognizable and intentional entry into the customer's commerce environment.",
       },
       {
         number: "02",
-        top: "52%",
-        left: "62%",
-        title: "Customer identification",
+        top: "66%",
+        left: "72%",
+        title: "Assigned rep identification",
         description:
-          "Authentication established the identity needed for downstream company, pricing, assortment, and storefront rules.",
+          "Page logic automatically updated display data based on ERP integrity, reducing the need for redundant data and manual tasking.",
       },
     ],
   },

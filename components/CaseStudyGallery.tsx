@@ -6,12 +6,12 @@ import { useEffect, useState } from "react";
 const slides = [
   {
     eyebrow: "Before",
-    title: "The previous storefront experience",
+    title: "The public storefront experience",
     image:
-      "/images/case-studies/b2b-commerce/before-storefront.png",
+      "/images/case-studies/b2b-commerce/before-home.png",
     alt: "Previous B2B storefront before the redesign",
     description:
-      "The earlier experience did not clearly surface the customer-specific structure already happening behind the scenes. Navigation, merchandising, and the storefront experience had room to better reflect how customers actually purchased.",
+      "The anonymous experience does not display the customer-specific structure already happening within the same URL scheme. Navigation, merchandising, and home page experience morph to better reflect the individual customers purchasing zone.",
   },
   {
     eyebrow: "After",
@@ -20,7 +20,7 @@ const slides = [
       "/images/case-studies/b2b-commerce/after-homepage.png",
     alt: "Updated homepage showing customer-specific branding",
     description:
-      "The updated homepage could reflect the signed-in customer's company relationship and provide a more relevant entry point into the commerce experience.",
+      "Post user login, the updated home reflects the signed-in customer's company details and provides a more relevant entry point into the commerce experience.",
   },
   {
     eyebrow: "After",

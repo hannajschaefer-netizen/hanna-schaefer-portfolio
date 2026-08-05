@@ -3,7 +3,6 @@ import Link from "next/link";
 import { projects, skillGroups } from "@/data/portfolio";
 import HomeSectionNav from "@/components/HomeSectionNav";
 
-
 const commerceLogos = [
   {
     name: "Sana Commerce",
@@ -67,6 +66,34 @@ const approach = [
   ["04", "Deliver and adapt", "Break the work into executable phases, resolve blockers, test assumptions, and adjust as new information appears."]
 ];
 
+const visualProjectImages = [
+  {
+    caption: "Digital commerce",
+    image: "/images/about/commerce.png",
+    alt: "B2B e-commerce experience",
+  },
+  {
+    caption: "Systems + migration",
+    image: "/images/about/systems.png",
+    alt: "Systems architecture and integration work",
+  },
+  {
+    caption: "Interactive products",
+    image: "/images/about/product-duo.png",
+    alt: "Interactive digital product",
+  },
+];
+
+const visualProjects = projects.map((project, index) => ({
+  ...project,
+  ...visualProjectImages[index],
+
+  logos:
+    index === 0
+      ? commerceLogos
+      : projectLogos[project.number] ?? [],
+}));
+
 export default function Home() {
   return (
     <>
@@ -110,10 +137,10 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="section" id="about">
+        <section className="section" id="work">
           <div className="container">
             <div className="intro-grid">
-              <div className="kicker">01 / About</div>
+              <div className="kicker">01 / Selected Work</div>
 
               <div>
                 <h2>I work where strategy, systems, and execution meet.</h2>
@@ -133,10 +160,61 @@ export default function Home() {
               </div>
             </div>
 
-            <div className="about-visual-strip">
+ <div className="visual-work-grid">
+  {visualProjects.map((project) => (
+    <Link
+      href={project.href}
+      className="visual-work-card"
+      key={project.number}
+      aria-label={`View ${project.caption} case study`}
+    >
+      <figure className="visual-work-figure">
+        <Image
+          src={project.image}
+          alt={project.alt}
+          fill
+          sizes="(max-width: 800px) 100vw, 33vw"
+          className="visual-work-image"
+        />
+
+        <div className="visual-work-overlay">
+          <div className="visual-work-logos" aria-hidden="true">
+            {project.logos.map((logo) => (
+              <span className="visual-work-logo" key={logo.name}>
+                <Image
+                  src={logo.src}
+                  alt=""
+                  width={34}
+                  height={34}
+                />
+              </span>
+            ))}
+          </div>
+
+          <div className="visual-work-details">
+            <div className="visual-work-detail">
+              <span>Role</span>
+              <p>{project.role}</p>
+            </div>
+
+            <div className="visual-work-detail">
+              <span>Systems</span>
+              <p>{project.systems.join(" · ")}</p>
+            </div>
+          </div>
+        </div>
+
+        <figcaption>{project.caption}</figcaption>
+      </figure>
+    </Link>
+  ))}
+</div>
+          
+
+            {/* <div className="about-visual-strip">
               <figure className="about-visual about-visual--wide">
                 <Image
-                  src="/images/about/commerce.webp"
+                  src="/images/about/commerce.png"
                   alt="B2B e-commerce experience"
                   fill
                   sizes="(max-width: 760px) 100vw, 45vw"
@@ -146,28 +224,28 @@ export default function Home() {
 
               <figure className="about-visual">
                 <Image
-                  src="/images/about/systems.webp"
+                  src="/images/about/systems.png"
                   alt="Systems architecture and integration work"
                   fill
                   sizes="(max-width: 760px) 100vw, 27vw"
                 />
-                <figcaption>Systems + integrations</figcaption>
+                <figcaption>Systems + migration</figcaption>
               </figure>
 
               <figure className="about-visual">
                 <Image
-                  src="/images/about/product.webp"
+                  src="/images/about/product-duo.png"
                   alt="Interactive digital product"
                   fill
                   sizes="(max-width: 760px) 100vw, 27vw"
                 />
                 <figcaption>Interactive products</figcaption>
               </figure>
-            </div>
+            </div>*/}
           </div>
         </section>
 
-        <section className="section soft" id="work">
+        {/* <section className="section soft">
           <div className="container">
             <div className="section-head">
               <div className="kicker">02 / Selected work</div>
@@ -262,29 +340,29 @@ export default function Home() {
               ))}
             </div>
           </div>
-        </section>
+        </section> */}
 
-        <section className="section" id="approach">
+        <section className="section soft" id="approach">
           <div className="container">
-            <div className="section-head split"><div><div className="kicker">03 / Approach</div><h2>Big picture first. Then the path forward.</h2></div><p>I map the system, define the real decision, create alignment, and move the work forward in clear, testable phases.</p></div>
+            <div className="section-head split"><div><div className="kicker">02 / Approach</div><h2>Big picture first. Then the path forward.</h2></div><p>I map the system, define the real decision, create alignment, and move the work forward in clear, testable phases.</p></div>
             <div className="approach-grid">
               {approach.map(([n, t, b]) => <article className="approach-card" key={n}><span>{n}</span><h3>{t}</h3><p>{b}</p></article>)}
             </div>
           </div>
         </section>
 
-        <section className="section soft" id="skills">
+        <section className="section" id="skills">
           <div className="container skills-layout">
-            <div className="section-head"><div className="kicker">04 / Technical fluency</div><h2>Comfortable across layers.</h2><p>I work closely enough with platforms, integrations, data, and front-end systems to ask better questions and make informed product decisions.</p></div>
+            <div className="section-head"><div className="kicker">03 / Technical fluency</div><h2>Comfortable across layers.</h2><p>I work closely enough with platforms, integrations, data, and front-end systems to ask better questions and make informed product decisions.</p></div>
             <div className="skills-grid">
               {skillGroups.map(g => <article key={g.title}><h3>{g.title}</h3><ul>{g.items.map(i => <li key={i}>{i}</li>)}</ul></article>)}
             </div>
           </div>
         </section>
 
-        <section className="section">
+        <section className="section soft">
           <div className="container contact-card" id="contact">
-            <div><div className="kicker">05 / Contact</div><h2>Have a complicated product problem?</h2><p>I&apos;m looking for technical product and project management opportunities where systems thinking and thoughtful execution matter.</p></div>
+            <div><div className="kicker">04 / Contact</div><h2>Have a complicated product problem?</h2><p>I&apos;m looking for technical product and project management opportunities where systems thinking and thoughtful execution matter.</p></div>
             <div className="contact-actions"><a className="btn btn-primary" href="mailto:hanna.j.schaefer@gmail.com">Start a conversation</a><a className="contact-email" href="mailto:hanna.j.schaefer@gmail.com">hanna.j.schaefer@gmail.com</a></div>
           </div>
         </section>

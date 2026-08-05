@@ -3,10 +3,9 @@
 import { useEffect, useState } from "react";
 
 const sections = [
-  { id: "about", number: "01", label: "About" },
-  { id: "work", number: "02", label: "Selected work" },
-  { id: "approach", number: "03", label: "Approach" },
-  { id: "skills", number: "04", label: "Technical skills" },
+  { id: "work", number: "01", label: "Selected work" },
+  { id: "approach", number: "02", label: "Approach" },
+  { id: "skills", number: "03", label: "Technical skills" },
 ];
 
 export default function HomeSectionNav() {

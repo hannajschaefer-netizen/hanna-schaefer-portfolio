@@ -10,7 +10,6 @@ export default function SiteHeader() {
         </Link>
 
         <nav className="nav-links">
-          <Link href="/#about">About</Link>
           <Link href="/#work">Work</Link>
           <Link href="/#approach">Approach</Link>
           <Link href="/#skills">Skills</Link>
